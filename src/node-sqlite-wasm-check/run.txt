@@ -1,0 +1,12 @@
+1. Setup and build
+npm init -y
+npm install -D vite
+npm install "@sqlite.org/sqlite-wasm"
+
+2. Run server:
+npx vite --open
+
+3. Hit the url: http://localhost:5173/
+Go to browser's devtool -> Application -> Storage
+Hit "Run Check"
+

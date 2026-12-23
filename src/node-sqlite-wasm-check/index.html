@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SQLite Wasm OPFS Check</title>
+  </head>
+  <body>
+    <label>
+      Events:
+      <input id="events" type="number" value="5000" min="100" max="50000" step="500" />
+    </label>
+    <label>
+      <input id="reset" type="checkbox" checked />
+      Reset OPFS before run
+    </label>
+    <button id="run">Run Check</button>
+    <button id="clear">Clear OPFS</button>
+    <pre id="out"></pre>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>

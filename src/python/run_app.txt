@@ -1,0 +1,8 @@
+1. run server.py using the below command
+python -m uvicorn server:app --reload --host 127.0.0.1 --port 8005
+
+2. run benchmark.py by running 
+py .\benchmark.py (generates the storage comparison between normal and autoprune mechanism)
+
+3. run benchmark_emperical_comparison.py by running
+py .\benchmark_emperical_comparison.py (generates the sql query time comparison between no_prune and autoprune mechanism)
